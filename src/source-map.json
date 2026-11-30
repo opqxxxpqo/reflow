@@ -1,0 +1,72 @@
+[
+  {
+    "widgetId": "home.settings",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.model",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.new-chat",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.quota",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.pinned",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.history",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.saved",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.attachment",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.voice",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  },
+  {
+    "widgetId": "home.composer",
+    "componentFile": "src/Notebook.tsx",
+    "componentExport": "NotebookWidget",
+    "defaultLayoutFile": "src/default-layout.json",
+    "registryFile": "src/registry.json"
+  }
+]

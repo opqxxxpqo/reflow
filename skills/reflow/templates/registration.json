@@ -1,0 +1,1 @@
+{"id":"home.quota","label":"模拟额度","zones":{"main-widgets":["card","compact"],"quick-actions":["compact"]},"locked":false,"defaultPlacement":{"id":"home.quota","region":"main-widgets","order":0,"size":"card","visible":true}}

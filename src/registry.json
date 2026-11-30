@@ -1,0 +1,103 @@
+{
+  "home.settings": {
+    "label": "设置",
+    "zones": {
+      "header": [
+        "standard"
+      ]
+    },
+    "locked": true
+  },
+  "home.model": {
+    "label": "研究模式",
+    "zones": {
+      "quick-actions": [
+        "compact"
+      ]
+    },
+    "locked": false
+  },
+  "home.new-chat": {
+    "label": "新建会话",
+    "zones": {
+      "quick-actions": [
+        "compact"
+      ],
+      "bottom-tools": [
+        "compact"
+      ]
+    },
+    "locked": false,
+    "fallback": "home.settings"
+  },
+  "home.quota": {
+    "label": "模拟额度",
+    "zones": {
+      "main-widgets": [
+        "card",
+        "compact"
+      ],
+      "quick-actions": [
+        "compact"
+      ]
+    },
+    "locked": false
+  },
+  "home.pinned": {
+    "label": "置顶会话",
+    "zones": {
+      "main-widgets": [
+        "standard",
+        "expanded"
+      ]
+    },
+    "locked": false
+  },
+  "home.history": {
+    "label": "会话历史",
+    "zones": {
+      "main-widgets": [
+        "compact",
+        "expanded"
+      ]
+    },
+    "locked": false
+  },
+  "home.saved": {
+    "label": "研究收藏",
+    "zones": {
+      "main-widgets": [
+        "compact",
+        "expanded"
+      ]
+    },
+    "locked": false
+  },
+  "home.attachment": {
+    "label": "测试附件",
+    "zones": {
+      "composer-tools": [
+        "compact"
+      ]
+    },
+    "locked": false
+  },
+  "home.voice": {
+    "label": "模拟语音",
+    "zones": {
+      "composer-tools": [
+        "compact"
+      ]
+    },
+    "locked": false
+  },
+  "home.composer": {
+    "label": "消息输入",
+    "zones": {
+      "composer": [
+        "standard"
+      ]
+    },
+    "locked": true
+  }
+}

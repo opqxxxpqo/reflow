@@ -1,0 +1,28 @@
+diff --git a/src/default-layout.json b/src/default-layout.json
+index fdcdaed..753d11c 100644
+--- a/src/default-layout.json
++++ b/src/default-layout.json
+@@ -1,5 +1,5 @@
+ {
+-  "revision": "home-v1",
++  "revision": "home-0923331c4ca2d4a0",
+   "placements": [
+     {
+       "id": "home.settings",
+@@ -11,14 +11,14 @@
+     {
+       "id": "home.model",
+       "region": "quick-actions",
+-      "order": 0,
++      "order": 1,
+       "size": "compact",
+       "visible": true
+     },
+     {
+       "id": "home.new-chat",
+       "region": "quick-actions",
+-      "order": 1,
++      "order": 0,
+       "size": "compact",
+       "visible": true
+     },

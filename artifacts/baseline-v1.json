@@ -1,0 +1,75 @@
+{
+  "revision": "home-v1",
+  "placements": [
+    {
+      "id": "home.settings",
+      "region": "header",
+      "order": 0,
+      "size": "standard",
+      "visible": true
+    },
+    {
+      "id": "home.model",
+      "region": "quick-actions",
+      "order": 0,
+      "size": "compact",
+      "visible": true
+    },
+    {
+      "id": "home.new-chat",
+      "region": "quick-actions",
+      "order": 1,
+      "size": "compact",
+      "visible": true
+    },
+    {
+      "id": "home.quota",
+      "region": "main-widgets",
+      "order": 0,
+      "size": "card",
+      "visible": true
+    },
+    {
+      "id": "home.pinned",
+      "region": "main-widgets",
+      "order": 1,
+      "size": "standard",
+      "visible": true
+    },
+    {
+      "id": "home.history",
+      "region": "main-widgets",
+      "order": 2,
+      "size": "expanded",
+      "visible": true
+    },
+    {
+      "id": "home.saved",
+      "region": "main-widgets",
+      "order": 3,
+      "size": "compact",
+      "visible": true
+    },
+    {
+      "id": "home.attachment",
+      "region": "composer-tools",
+      "order": 0,
+      "size": "compact",
+      "visible": true
+    },
+    {
+      "id": "home.voice",
+      "region": "composer-tools",
+      "order": 1,
+      "size": "compact",
+      "visible": true
+    },
+    {
+      "id": "home.composer",
+      "region": "composer",
+      "order": 0,
+      "size": "standard",
+      "visible": true
+    }
+  ]
+}

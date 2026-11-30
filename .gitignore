@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+android/
+ios/
+dist/
+*.log
+*.keystore
+.gradle/
+.reflow-apply.lock
+artifacts/*.apk
+__pycache__/

@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Reflow · 研究手记",
+    "slug": "reflow-research",
+    "version": "0.1.0",
+    "android": {
+      "package": "dev.reflow.research",
+      "permissions": [],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "orientation": "default"
+  }
+}
