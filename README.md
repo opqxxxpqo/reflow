@@ -1,5 +1,7 @@
 # Reflow
 
+**简体中文** · [English](README.en.md)
+
 面向 AI 独立开发者的运行时 UX 迭代工具。支持源码可控的 Expo / React Native 项目，仓库内附「研究手记」功能示例。
 
 [下载 Android 内测版](https://github.com/opqxxxpqo/reflow/releases/tag/v0.1.0) · [UX 设计说明](docs/UX_DESIGN.md) · [接入 Skill](skills/reflow/SKILL.md) · [测试记录](docs/TEST_RESULTS.md)
